@@ -17,8 +17,4 @@ new user id and password for the candidate.
 The candidate uses their credentials for the second time to login and
 fills the application.
 On completion of their submission the candidate logs out.
-Natasha B & Nithya K & Pavithra CV & Sri Kanaga Priyaa. M HR MANAGEMENT SYSTEM May 1, 2017 4 / 6
-Working
-The HR manager logins to see number of candidates qualifying for
-the interview.
-The candidate logins to see whether he is qualified or not
+
